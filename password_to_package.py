@@ -126,9 +126,7 @@ technical_metadata = {
         "root_group": {
             "survey": {
                 "attributes": {
-                    "title": "Password Security Survey",
-                    "n_responses": 1000,
-                    "n_questions": 10
+                    "title": "Password Security Survey"
                 },
                 "subgroups": {
                     "by_school": {
