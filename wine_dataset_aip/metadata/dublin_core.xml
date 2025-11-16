@@ -1,0 +1,20 @@
+<?xml version="1.0" ?>
+<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:title>Wine Recognition Dataset</dc:title>
+  <dc:creator>Forina, M.</dc:creator>
+  <dc:creator>Stefan Aeberhard</dc:creator>
+  <dc:subject>Wine</dc:subject>
+  <dc:subject>Chemical Analysis</dc:subject>
+  <dc:subject>Classification</dc:subject>
+  <dc:subject>Machine Learning</dc:subject>
+  <dc:description>Results of a chemical analysis of wines grown in the same region in Italy but derived from three different cultivars. The analysis determined the quantities of 13 constituents found in each of the three types of wines.</dc:description>
+  <dc:publisher>Institute of Pharmaceutical and Food Analysis and Technologies</dc:publisher>
+  <dc:contributor>Riccardo Leardi</dc:contributor>
+  <dc:date>1991-07</dc:date>
+  <dc:type>Dataset</dc:type>
+  <dc:format>application/x-hdf5</dc:format>
+  <dc:identifier>wine_dataset_v1.0</dc:identifier>
+  <dc:source>Via Brigata Salerno, 16147 Genoa, Italy</dc:source>
+  <dc:language>en</dc:language>
+  <dc:rights>Public Domain</dc:rights>
+</oai_dc:dc>

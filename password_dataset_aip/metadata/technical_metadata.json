@@ -1,0 +1,25 @@
+{
+  "Collection_technology": "Google Forms",
+  "data_structure": {
+    "root_group": {
+      "survey": {
+        "attributes": {
+          "title": "Password Security Survey",
+          "n_responses": 1000,
+          "n_questions": 10
+        },
+        "subgroups": {
+          "by_school": {
+            "description": "Responses grouped by school"
+          },
+          "by_year": {
+            "description": "Responses grouped by year"
+          },
+          "raw_data": {
+            "description": "All survey responses"
+          }
+        }
+      }
+    }
+  }
+}

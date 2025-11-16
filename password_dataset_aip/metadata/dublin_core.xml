@@ -1,0 +1,17 @@
+<?xml version="1.0" ?>
+<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+  <dc:title>Data Science Assignment 2</dc:title>
+  <dc:creator>Ryan Hickey</dc:creator>
+  <dc:creator>Alex Orr</dc:creator>
+  <dc:creator>Ngawang Ghongwatsang</dc:creator>
+  <dc:subject>Password Security</dc:subject>
+  <dc:subject>Survey Data</dc:subject>
+  <dc:subject>Data Science</dc:subject>
+  <dc:description>Results of a survey on password security practices among students.</dc:description>
+  <dc:date>2025-10-08</dc:date>
+  <dc:type>Dataset</dc:type>
+  <dc:format>application/x-hdf5</dc:format>
+  <dc:source>Rensselaer Polytechnic Institute</dc:source>
+  <dc:language>en</dc:language>
+  <dc:rights>Public Domain</dc:rights>
+</oai_dc:dc>

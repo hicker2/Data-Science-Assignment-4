@@ -1,0 +1,43 @@
+<?xml version="1.0" ?>
+<mets xmlns="http://www.loc.gov/METS/v2" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/METS/v2 http://www.loc.gov/standards/mets/mets2.xsd" OBJID="wine_dataset_aip_v1.0" LABEL="Wine Recognition Dataset AIP" TYPE="dataset">
+  <metsHdr CREATEDATE="2025-11-16T13:11:46.503280">
+    <agent ROLE="CREATOR" TYPE="ORGANIZATION">
+      <name>Wine Dataset AIP Creator</name>
+    </agent>
+  </metsHdr>
+  <mdSec ID="MDSEC1">
+    <md ID="MD_DESC1" USE="DESCRIPTIVE">
+      <mdRef LOCREF="metadata/dublin_core.xml" LOCTYPE="URL" MDTYPE="DC"/>
+    </md>
+    <md ID="MD_TECH1" USE="TECHNICAL">
+      <mdRef LOCREF="metadata/technical_metadata.json" LOCTYPE="URL" MDTYPE="OTHER"/>
+    </md>
+    <md ID="MD_PROV1" USE="SOURCE">
+      <mdRef LOCREF="metadata/provenance.json" LOCTYPE="URL" MDTYPE="OTHER"/>
+    </md>
+  </mdSec>
+  <fileSec>
+    <fileGrp USE="DATA" ID="FG1">
+      <file ID="FILE1" MIMETYPE="application/x-hdf5" SIZE="20623" CHECKSUM="68957454b8af8ccc8822279472b08087a1df627a6542d045bbe54cbe21fe2c20" CHECKSUMTYPE="SHA-256" MDID="MD_TECH1">
+        <FLocat LOCREF="data/wine_dataset.h5" LOCTYPE="URL"/>
+      </file>
+    </fileGrp>
+    <fileGrp USE="DOCUMENTATION" ID="FG2">
+      <file ID="DOC1" MIMETYPE="text/plain">
+        <FLocat LOCREF="documentation/wine.names" LOCTYPE="URL"/>
+      </file>
+    </fileGrp>
+  </fileSec>
+  <structSec>
+    <structMap TYPE="physical" LABEL="Wine Dataset AIP Structure">
+      <div TYPE="Archival Information Package" LABEL="Wine Dataset AIP" MDID="MD_DESC1">
+        <div TYPE="data" LABEL="Dataset Files">
+          <fptr FILEID="FILE1"/>
+        </div>
+        <div TYPE="documentation" LABEL="Documentation">
+          <fptr FILEID="DOC1"/>
+        </div>
+      </div>
+    </structMap>
+  </structSec>
+</mets>

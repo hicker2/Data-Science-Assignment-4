@@ -1,0 +1,13 @@
+{
+  "data_source": "Data Science Assignment 2.csv",
+  "data_collection_method": "Google Forms Survey",
+  "data_processing": [
+    "Data was collected by sending the Google Form in the repository to various students at Rensselear Polytechnic Institute.",
+    "Responses were compiled into a CSV file.",
+    "Data was cleaned and organized into an HDF5 file structure."
+  ],
+  "package_creation": {
+    "created_by": "Wine Dataset AIP Creator Script",
+    "creation_date": "2025-11-16T13:11:51.638551"
+  }
+}

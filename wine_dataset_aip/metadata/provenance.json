@@ -1,0 +1,38 @@
+{
+  "sources": [
+    {
+      "author": "Forina, M. et al",
+      "title": "PARVUS - An Extendible Package for Data Exploration, Classification and Correlation",
+      "institution": "Institute of Pharmaceutical and Food Analysis and Technologies",
+      "location": "Via Brigata Salerno, 16147 Genoa, Italy"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Stefan Aeberhard",
+      "email": "stefan@coral.cs.jcu.edu.au",
+      "role": "Data provider",
+      "date": "July 1991"
+    },
+    {
+      "name": "Riccardo Leardi",
+      "email": "riclea@anchem.unige.it",
+      "role": "Attribute donor"
+    },
+    {
+      "name": "C.Blake",
+      "role": "Database updater",
+      "date": "September 21, 1998"
+    }
+  ],
+  "references": [
+    {
+      "citation": "S. Aeberhard, D. Coomans and O. de Vel, Comparison of Classifiers in High Dimensional Settings, Tech. Rep. no. 92-02, (1992), Dept. of Computer Science and Dept. of Mathematics and Statistics, James Cook University of North Queensland",
+      "submitted_to": "Technometrics"
+    },
+    {
+      "citation": "S. Aeberhard, D. Coomans and O. de Vel, THE CLASSIFICATION PERFORMANCE OF RDA, Tech. Rep. no. 92-01, (1992), Dept. of Computer Science and Dept. of Mathematics and Statistics, James Cook University of North Queensland",
+      "submitted_to": "Journal of Chemometrics"
+    }
+  ]
+}

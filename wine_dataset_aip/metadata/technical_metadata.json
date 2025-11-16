@@ -1,0 +1,45 @@
+{
+  "dataset_info": {
+    "n_samples": 178,
+    "n_features": 13,
+    "n_classes": 3,
+    "class_distribution": {
+      "class_1": 59,
+      "class_2": 71,
+      "class_3": 48
+    },
+    "features": [
+      "Alcohol",
+      "Malic acid",
+      "Ash",
+      "Alcalinity of ash",
+      "Magnesium",
+      "Total phenols",
+      "Flavanoids",
+      "Nonflavanoid phenols",
+      "Proanthocyanins",
+      "Color intensity",
+      "Hue",
+      "OD280/OD315 of diluted wines",
+      "Proline"
+    ],
+    "data_types": "All attributes are continuous",
+    "missing_values": "None"
+  },
+  "collection_info": {
+    "original_variables": 30,
+    "included_variables": 13,
+    "note": "Initial data set had around 30 variables, this version contains 13 dimensional subset"
+  },
+  "usage_recommendations": {
+    "preprocessing": "Suggest to standardise variables for certain uses (e.g. for use with classifiers which are NOT scale invariant)",
+    "suitability": "Well posed problem with well behaved class structures. Good for first testing of a new classifier, but not very challenging"
+  },
+  "benchmark_results": {
+    "method": "leave-one-out technique on z-transformed data",
+    "RDA": "100%",
+    "QDA": "99.4%",
+    "LDA": "98.9%",
+    "1NN": "96.1%"
+  }
+}

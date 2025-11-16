@@ -1,0 +1,26 @@
+<?xml version="1.0" ?>
+<mets xmlns="http://www.loc.gov/METS/v2" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.loc.gov/METS/v2 http://www.loc.gov/standards/mets/mets2.xsd" OBJID="password_dataset_aip_v1.0" LABEL="Password Dataset AIP" TYPE="dataset">
+  <metsHdr CREATEDATE="2025-11-16T13:11:51.638946">
+    <agent ROLE="CREATOR" TYPE="ORGANIZATION">
+      <name>Password Dataset AIP Creator</name>
+    </agent>
+  </metsHdr>
+  <mdSec ID="MDSEC1">
+    <md ID="MD_DESC1" USE="DESCRIPTIVE">
+      <mdRef LOCREF="metadata/dublin_core.xml" LOCTYPE="URL" MDTYPE="DC"/>
+    </md>
+    <md ID="MD_TECH1" USE="TECHNICAL">
+      <mdRef LOCREF="metadata/technical_metadata.json" LOCTYPE="URL" MDTYPE="OTHER"/>
+    </md>
+    <md ID="MD_PROV1" USE="SOURCE">
+      <mdRef LOCREF="metadata/provenance.json" LOCTYPE="URL" MDTYPE="OTHER"/>
+    </md>
+  </mdSec>
+  <fileSec>
+    <fileGrp USE="DATA" ID="FG1">
+      <file ID="FILE1" MIMETYPE="application/x-hdf5" SIZE="304264" CHECKSUM="2bd609ca3eec83f65f9936cc139a49354826635664c75a7daff24b4ea5d2fc44" CHECKSUMTYPE="SHA-256" MDID="MD_TECH1">
+        <FLocat LOCREF="data/password_dataset.h5" LOCTYPE="URL"/>
+      </file>
+    </fileGrp>
+  </fileSec>
+</mets>
